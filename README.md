@@ -17,10 +17,15 @@ El proyecto está estructurado siguiendo principios de **Arquitectura Limpia (Cl
 ## 📂 Estructura del Proyecto
 
 ```text
-floreria/
+src/main/java/com/uisrael/floreria/
 ├── dominio/          # Entidades del modelo de negocio y reglas centrales
 ├── aplicacion/     # Casos de uso y lógica de aplicación (en progreso)
 ├── infraestructura/  # Persistencia JPA, configuración de BD y adaptadores
+    └── persistencia/
+        └── jpa/
+            ├── ClienteEntity.java
+            ├── FlorEntity.java
+            └── ...
 └── presentacion/    # Controladores REST y DTOs (pendiente)
 ```
 
